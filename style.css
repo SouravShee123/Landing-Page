@@ -1,0 +1,209 @@
+/* 1. GLOBAL RESETS */
+* {
+    margin: 0;
+    padding: 0;
+    /* Keeps element padding and borders inside the total specified width/height */
+    box-sizing: border-box; 
+}
+
+body {
+    /* Set the default font across the entire webpage */
+    font-family: "Roboto", sans-serif;   
+}
+
+/* 2. HEADER OUTER WRAPPER */
+.header {
+    background-color: #1F2937; 
+    color: #F9FAF8;
+    padding: 16px 0 80px 0;    /* Generous bottom padding to give hero section breathing room */
+}
+
+/* 3. LAYOUT CONTAINER */
+.container {
+    max-width: 1000px; /* Restricts content width so it doesn't stretch infinitely on wide monitors */
+    margin: 0 auto;    /* Centers the container horizontally on the screen */
+    padding: 0 24px;   /* Adds side spacing so content doesn't hit screen edges on small devices */
+}
+
+/* 4. HEADER NAVIGATION BAR */
+.header-top {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    margin-bottom: 72px;            /* Creates vertical space separating the nav bar from hero content */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #F9FAF8;
+}
+
+.nav-links {
+    list-style: none; 
+    display: flex;
+    gap: 24px;       
+}
+
+.nav-links a {
+    text-decoration: none; /* Removes browser default underline from links */
+    color: #E5E7EB;        
+    font-size: 18px;
+}
+
+/* 5. HERO SECTION */
+.header-bot {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    gap: 32px;                     
+}
+
+.hero-section {
+    max-width: 450px; 
+}
+
+.main-text {
+    font-size: 48px;
+    font-weight: 900;    
+    color: #F9FAF8;
+    line-height: 1.1;    
+    margin-bottom: 8px;  
+}
+
+.subText {
+    font-size: 18px;
+    color: #E5E7EB;       
+    margin-bottom: 16px; 
+    line-height: 1.4;    
+}
+
+/* 6. Sign up BUTTON */
+.signUp {
+    background-color: #3882F6; 
+    color: white;
+    border: none;              /* Removes default browser button border */
+    padding: 8px 32px;        
+    border-radius: 8px;       
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;           /* Changes mouse cursor to hand pointer on hover */
+}
+
+/* 7. IMAGE PLACEHOLDER BOX */
+.image-placeholder {
+    background-color: #6D7280; 
+    color: #E5E7EB;
+    width: 500px;
+    height: 220px;
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+    flex-shrink: 0;            /* Prevents Flexbox from shrinking this box on smaller screens */
+}
+
+/* 8.BOX PART WITH RANDOM TEXT IN IT*/
+.info-container{
+    text-align: center;
+}
+.random-text{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    margin-top: 36px;
+    margin-bottom: 30px;
+}
+.card-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 36px;
+} 
+.card{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 120px;
+}
+.box{
+    height: 120px;
+    width: 120px;
+    border: 4px solid #3882F6;
+    border-radius: 12px;
+    margin-bottom: 8px;
+}
+.subtext {
+  font-size: 13px;
+  color: #666;
+}
+
+/* 9. QUOTE SECTION */
+.quote-section {
+    background-color: #E5E7EB;
+    padding: 100px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.quote-container {
+    width: 820px;
+}
+
+.quote-text {
+    font-size: 32px;
+    font-style: italic;
+    font-weight: 300;
+    color: #1F2937;
+    line-height: 1.35;
+    margin-bottom: 8px;
+}
+
+.quote-author {
+    text-align: right;
+    font-size: 22px;
+    font-weight: 900;
+    color: #1F2937;
+}
+
+/* 10. CALL TO ACTION SECTION */
+.cta-section {
+    background-color: #ffffff;
+    padding: 100px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.cta-container {
+    background-color: #3882F6;
+    border-radius: 10px;
+    width: 960px;
+    height: 150px;
+    padding: 0 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cta-title {
+    color: #F9FAF8;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.cta-subText {
+    color: #E5E7EB;
+    font-size: 15px;
+}
+
+.cta-signUp {
+    background-color: transparent;
+    color: #F9FAF8;
+    border: 2px solid #F9FAF8;
+    padding: 8px 32px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
